@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Empresa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="shell">
+    <h1 class="grad-2">Registro de Empresa</h1>
+    <p class="lead">Ingrese la información de su empresa para crear una cuenta.</p>
+
+    <form class="form" action="#" method="POST">
+
+      <div class="form-group">
+        <label for="empresa">Nombre de la empresa</label>
+        <input type="text" id="empresa" name="empresa" required>
+      </div>
+
+      <div class="form-group">
+        <label for="ruc">RUC o identificación fiscal</label>
+        <input type="text" id="ruc" name="ruc" required>
+      </div>
+
+      <div class="form-group">
+        <label for="sector">Sector empresarial</label>
+        <input type="text" id="sector" name="sector" required>
+      </div>
+
+      <div class="form-group">
+        <label for="correo_empresa">Correo corporativo</label>
+        <input type="email" id="correo_empresa" name="correo_empresa" required>
+      </div>
+
+      <div class="form-group">
+        <label for="telefono_empresa">Teléfono de contacto</label>
+        <input type="tel" id="telefono_empresa" name="telefono_empresa">
+      </div>
+
+      <div class="form-group">
+        <label for="clave_empresa">Contraseña</label>
+        <input type="password" id="clave_empresa" name="clave_empresa" required>
+      </div>
+
+      <button class="btn primary" type="submit">Registrar empresa</button>
+
+    </form>
+
+    <footer>
+      <a class="btn" href="Registro.html">Volver</a>
+    </footer>
+  </main>
+
+</body>
+</html>
